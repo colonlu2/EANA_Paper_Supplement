@@ -1,0 +1,15 @@
+experimental_set,frequency_kHz,departure,absolute_gap_mPa_RMS,EANA_bound_exceeded
+Untuned superposition,16.0,below lower bound,2.272863276672428,False
+Untuned superposition,17.0,below lower bound,3.220566954722309,False
+Untuned superposition,18.0,above upper bound,0.44228358278899926,True
+Untuned superposition,20.0,below lower bound,4.643035787586319,False
+Untuned superposition,27.0,below lower bound,5.551000228363079,True
+Steady cancellation tuning,4.0,below lower bound,0.25918884983025786,True
+Steady cancellation tuning,17.0,below lower bound,0.4712199345761451,False
+Steady cancellation tuning,21.0,below lower bound,0.4018542630455064,False
+Steady cancellation tuning,25.0,below lower bound,0.26751541984716687,True
+Steady cancellation tuning,27.0,below lower bound,0.8369323073558477,True
+Steady cancellation tuning,28.0,below lower bound,0.20346999170017463,True
+Steady cancellation tuning,31.0,below lower bound,0.1481125815037514,True
+Steady cancellation tuning,32.0,below lower bound,0.22419424744267274,True
+Repeated cancellation tuning,35.0,below lower bound,1.2971835409011432,True

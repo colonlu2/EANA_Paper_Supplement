@@ -1,0 +1,10 @@
+# Versions used to validate the complete notebook workflow.
+numpy==2.4.3
+pandas==3.0.1
+scipy==1.17.1
+matplotlib==3.10.8
+ipython==9.11.0
+ipykernel==7.2.0
+jupyterlab==4.5.6
+nbformat==5.10.4
+nbclient==0.10.4
